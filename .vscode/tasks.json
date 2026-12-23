@@ -1,0 +1,41 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Run Active C++ File",
+      "type": "shell",
+      "command": "make",
+      "args": ["cpp", "FILE=${relativeFile}"],
+      "group": "build",
+      "presentation": { "reveal": "always", "panel": "shared" },
+      "problemMatcher": ["$gcc"]
+    },
+    {
+      "label": "Run Active Java File",
+      "type": "shell",
+      "command": "make",
+      "args": ["java", "FILE=${relativeFile}"],
+      "group": "build",
+      "presentation": { "reveal": "always", "panel": "shared" },
+      "problemMatcher": []
+    },
+    {
+      "label": "Run Active Python File (pytest)",
+      "type": "shell",
+      "command": "make",
+      "args": ["py", "FILE=${relativeFile}"],
+      "group": "test",
+      "presentation": { "reveal": "always", "panel": "shared" },
+      "problemMatcher": []
+    },
+    {
+      "label": "Run All Tests",
+      "type": "shell",
+      "command": "make",
+      "args": ["test"],
+      "group": { "kind": "test", "isDefault": true },
+      "presentation": { "reveal": "always", "panel": "shared" },
+      "problemMatcher": []
+    }
+  ]
+}

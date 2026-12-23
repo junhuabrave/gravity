@@ -1,0 +1,19 @@
+# Build outputs
+build/
+*.out
+*.o
+*.dSYM/
+*.class
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# OS / Editor
+.DS_Store
+*.swp
+*.swo
+.clangd/
+compile_commands.json

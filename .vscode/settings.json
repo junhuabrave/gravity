@@ -1,0 +1,28 @@
+{
+  "python.defaultInterpreterPath": "/Library/Frameworks/Python.framework/Versions/3.14/bin/python3",
+  "python.testing.pytestEnabled": true,
+  "python.testing.unittestEnabled": false,
+  "python.testing.pytestArgs": [
+    "python/problems"
+  ],
+  "python.analysis.extraPaths": [
+    "${workspaceFolder}/python"
+  ],
+  "java.jdt.ls.java.home": "/opt/homebrew/opt/openjdk@21/libexec/openjdk.jdk/Contents/Home",
+  "java.project.sourcePaths": [
+    "java/lib",
+    "java/problems"
+  ],
+  "C_Cpp.default.compilerPath": "/opt/homebrew/bin/g++-16",
+  "C_Cpp.default.cppStandard": "c++20",
+  "C_Cpp.default.includePath": [
+    "${workspaceFolder}/cpp/include"
+  ],
+  "clangd.arguments": [
+    "--fallback-style=Google"
+  ],
+  "files.associations": {
+    "*.hpp": "cpp"
+  },
+  "editor.formatOnSave": false
+}

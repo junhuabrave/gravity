@@ -1,0 +1,31 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Python: Active File",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${file}",
+      "console": "integratedTerminal",
+      "env": {
+        "PYTHONPATH": "${workspaceFolder}/python"
+      }
+    },
+    {
+      "name": "Java: Active File",
+      "type": "java",
+      "request": "launch",
+      "mainClass": "${fileBasenameNoExtension}",
+      "vmArgs": "-ea"
+    },
+    {
+      "name": "C++: Build & Debug Active File",
+      "type": "lldb",
+      "request": "launch",
+      "program": "${workspaceFolder}/build/cpp/${fileBasenameNoExtension}",
+      "args": [],
+      "cwd": "${workspaceFolder}",
+      "preLaunchTask": "Run Active C++ File"
+    }
+  ]
+}
